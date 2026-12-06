@@ -1,0 +1,11 @@
+{
+  "name": "antigravity-hakimi-pet",
+  "displayName": "Hakimi Pet",
+  "version": "1.0.0",
+  "description": "Unofficial native Windows WPF desktop pet plugin for Antigravity with free dragging, immediate minimize/blur hiding, and custom character pack support.",
+  "author": "Atiantis-qq",
+  "license": "MIT",
+  "repository": "https://github.com/Atiantis-qq/antigravity-hakimi-pet",
+  "homepage": "https://github.com/Atiantis-qq/antigravity-hakimi-pet#readme",
+  "logo": "assets/logo.svg"
+}

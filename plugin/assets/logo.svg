@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="catHood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8894FA"/>
+      <stop offset="100%" stop-color="#6D5ED8"/>
+    </linearGradient>
+  </defs>
+  <!-- Ears -->
+  <polygon points="28,58 20,20 54,36" fill="url(#catHood)" stroke="#272344" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="31,51 26,29 47,39" fill="#F5A8D8"/>
+  <polygon points="100,58 108,20 74,36" fill="url(#catHood)" stroke="#272344" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="97,51 102,29 81,39" fill="#F5A8D8"/>
+  <!-- Head -->
+  <ellipse cx="64" cy="72" rx="44" ry="38" fill="url(#catHood)" stroke="#272344" stroke-width="4"/>
+  <!-- Inner Face -->
+  <ellipse cx="64" cy="78" rx="34" ry="27" fill="#FFFAF5" stroke="#272344" stroke-width="3"/>
+  <!-- Eyes -->
+  <circle cx="50" cy="76" r="6" fill="#272344"/>
+  <circle cx="48" cy="74" r="2.2" fill="#FFFFFF"/>
+  <circle cx="78" cy="76" r="6" fill="#272344"/>
+  <circle cx="76" cy="74" r="2.2" fill="#FFFFFF"/>
+  <!-- Cheeks -->
+  <ellipse cx="41" cy="84" rx="5.5" ry="3" fill="#F38FB8" opacity="0.65"/>
+  <ellipse cx="87" cy="84" rx="5.5" ry="3" fill="#F38FB8" opacity="0.65"/>
+  <!-- Mouth -->
+  <path d="M58,86 Q61,90 64,86 Q67,90 70,86" fill="none" stroke="#272344" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Star Hairpin -->
+  <path d="M90,42 L93,48 L99,51 L93,54 L90,60 L87,54 L81,51 L87,48 Z" fill="#EFB83F" stroke="#272344" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

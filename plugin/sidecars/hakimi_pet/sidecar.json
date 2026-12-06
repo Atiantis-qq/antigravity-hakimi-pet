@@ -1,0 +1,8 @@
+{
+  "command": "../../bin/HakimiPet.exe",
+  "args": ["sidecar"],
+  "restart_policy": "always",
+  "display_name": "Hakimi Pet",
+  "description": "Native Windows WPF desktop pet sidecar for Antigravity.",
+  "has_web_ui": false
+}

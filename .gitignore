@@ -1,0 +1,12 @@
+# .NET build artifacts
+bin/
+obj/
+dist/
+*.user
+*.suo
+.vs/
+
+# Never commit personal transcripts, logs, or screenshots
+*.jsonl
+*.log
+screenshots/

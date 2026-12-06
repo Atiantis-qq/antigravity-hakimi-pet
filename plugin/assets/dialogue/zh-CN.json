@@ -1,0 +1,60 @@
+{
+  "policy": {
+    "defaultTtlMs": 5200,
+    "ambientCooldownMs": 65000,
+    "warningCooldownMs": 180000
+  },
+  "lines": {
+    "idle": [
+      { "text": "盯着你写代码，不许偷偷摸鱼哦。", "expr": "idle" },
+      { "text": "人类，记得喝水，嗓子冒烟可不行。", "expr": "idle" },
+      { "text": "本喵没摸鱼，只是在闭目养神～", "expr": "blink" },
+      { "text": "深呼吸，写 bug 也是成长的一部分…", "expr": "blink" },
+      { "text": "才、才不是特意陪你的，顺路而已～", "expr": "wink" },
+      { "text": "代码写累了？特批你摸一下耳朵！", "expr": "wink" },
+      { "text": "提交之前看 diff，少掉两根头发～", "expr": "wink" },
+      { "text": "先保存文件，再夸本喵，都很重要！", "expr": "laugh" },
+      { "text": "今天状态拉满，需求尽管放马过来！", "expr": "laugh" },
+      { "text": "嘿嘿，今天也在认真营业中～", "expr": "squint" },
+      { "text": "哇呀，被你戳到痒痒肉啦！", "expr": "squint" },
+      { "text": "呜…好久没理我，都要长蘑菇啦…", "expr": "crying" },
+      { "text": "呼噜…有点犯困喵，歇五分钟吧？", "expr": "sleepy" },
+      { "text": "熬夜会掉毛的，猫和人类都一样哦…", "expr": "sleepy" }
+    ],
+    "thinking": [
+      { "text": "别催别催，在长脑子了～", "expr": "idle" },
+      { "text": "让我闭眼捋捋思路…", "expr": "blink" },
+      { "text": "喵式推理启动中，先别揪呆毛！", "expr": "idle" },
+      { "text": "哼哼，马上给你想出最优解！", "expr": "wink" }
+    ],
+    "success": [
+      { "text": "搞定啦！快夸夸本喵！", "expr": "laugh" },
+      { "text": "小小一步，轻松拿下～", "expr": "wink" },
+      { "text": "哇塞！一遍就跑通啦！", "expr": "squint" },
+      { "text": "干得漂亮，奖励自己喝口水吧！", "expr": "laugh" }
+    ],
+    "petting": [
+      { "text": "哇呀！摸头太舒服了喵～", "expr": "squint" },
+      { "text": "哼哼，手法合格，准你再摸一下！", "expr": "laugh" },
+      { "text": "谁、谁在呼噜？才不是本喵！", "expr": "squint" },
+      { "text": "呆毛要被你揉翘起来啦～", "expr": "wink" }
+    ],
+    "warning": [
+      { "text": "呜…刚才有点小状况，看看日志吧。", "expr": "crying" },
+      { "text": "好像卡了一下下，别慌，我陪你查！", "expr": "crying" }
+    ],
+    "error": [
+      { "text": "呜呜…报错了，快哄哄本喵一起修！", "expr": "crying" },
+      { "text": "才、才没哭！眼睛在散热啦！", "expr": "crying" },
+      { "text": "本喵也会卡壳的，不许笑话我！", "expr": "crying" }
+    ],
+    "canceled": [
+      { "text": "停下啦？那本喵先伸个懒腰～", "expr": "blink" },
+      { "text": "好吧，先歇口气，有事再喊我哦。", "expr": "sleepy" }
+    ],
+    "sleepy": [
+      { "text": "Zzz…呼噜呼噜…有事戳醒我喵…", "expr": "sleepy" },
+      { "text": "梦里全是零报错的完美代码…Zzz…", "expr": "sleepy" }
+    ]
+  }
+}

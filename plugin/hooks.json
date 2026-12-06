@@ -1,0 +1,32 @@
+{
+  "antigravity-hakimi-pet": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "bin\\HakimiPet.exe hook SessionStart",
+        "timeout": 10
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "bin\\HakimiPet.exe hook PreInvocation",
+        "timeout": 10
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "bin\\HakimiPet.exe hook PostInvocation",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "bin\\HakimiPet.exe hook Stop",
+        "timeout": 10
+      }
+    ]
+  }
+}
