@@ -6,7 +6,19 @@
 
 专为 **Google Antigravity（Windows 桌面端）** 打造的纯原生 **C# WPF（.NET 8）** 透明桌宠插件。基于反重力官方 **Sidecar** 托管运行，彻底解决独立桌宠的三大痛点：
 
-## 核心特性（`v1.0.0`）
+## 效果截图
+
+<p align="center">
+  <img src="docs/images/settings-panel.png" width="420" alt="设置面板">
+  <img src="docs/images/bubble-stats.png" width="300" alt="Token / 步骤 / 近 5h 统计气泡">
+</p>
+
+<p align="center">
+  <img src="docs/images/happy-expression.png" width="260" alt="开心微表情">
+  <em>点击桌宠即可在星空云朵气泡里看到今日 Token / 步骤 / 近 5 小时用量，角色支持多套微表情差分与完整设置面板。</em>
+</p>
+
+## 核心特性（`v1.0.1`）
 
 - **随开随走、零外部脚本**：打开反重力 1 秒内自动现身；关闭反重力或在插件页禁用后 1 秒内彻底退出，零残留进程；单实例互斥锁杜绝多开泄漏。
 - **最小化 / 失焦立刻隐藏**：同进程 Win32 `SetWinEventHook` + `DWMWA_CLOAKED` 实时监听，最小化、切浏览器、切虚拟桌面瞬间隐藏不留桌面（右键设置也支持切换「仅最小化隐藏」或「常驻」）。

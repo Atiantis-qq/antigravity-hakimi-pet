@@ -6,7 +6,19 @@
 
 A lightweight, native Windows **C# WPF (.NET 8)** desktop pet plugin for **Google Antigravity**. Runs as an official Antigravity **Sidecar**—starts automatically with Antigravity, exits cleanly with zero orphan processes when Antigravity closes or the plugin is disabled, hides immediately on minimize/blur, and drags freely anywhere inside the Antigravity window.
 
-## Highlights (`v1.0.0`)
+## Screenshots
+
+<p align="center">
+  <img src="docs/images/settings-panel.png" width="420" alt="Settings panel">
+  <img src="docs/images/bubble-stats.png" width="300" alt="Token, step and 5-hour usage bubble">
+</p>
+
+<p align="center">
+  <img src="docs/images/happy-expression.png" width="260" alt="Happy micro-expression">
+  <em>The pet shows exact local token / step / rolling 5-hour stats in a starry cloud bubble, with per-expression artwork and a full settings card.</em>
+</p>
+
+## Highlights (`v1.0.1`)
 
 - **Official Sidecar Lifecycle**: Supervised by Antigravity `language_server` (`restart_policy: always`, `has_web_ui: false`) + `OpenProcess(SYNCHRONIZE)` parent handle watchdog + per-user Named Mutex single-instance lock. Zero external start/stop scripts.
 - **Zero Injection & Zero System Tampering**: Does **not** modify `.lnk` shortcuts, does **not** enable `--remote-debugging-port`, does **not** inject CDP/DLLs, and does **not** patch `app.asar`.
