@@ -37,9 +37,15 @@
 
 ## 安装方法（Windows 10/11）
 
-1. 从 GitHub Releases 下载对应版本压缩包：
-   - **轻量版（~2 MB）**：需本机已装 [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)。
-   - **独立单文件版**：无需额外运行环境，解压即用。
+1. 先对照下表，从 GitHub Releases 下载对应版本的压缩包：
+
+   | 你的电脑 | 下载哪个 |
+   | --- | --- |
+   | 没装过 .NET，也不想装 | **独立单文件版**（约 70 MB），不依赖任何运行环境 |
+   | 已经装过 [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) 或 SDK | **轻量版**（约 1.5 MB），体积最小 |
+
+   拿不准就选「独立单文件版」——任何 Windows 10/11 解压即用，不需要额外设置。
+
 2. **解压前请务必核对 `SHA256SUMS.txt`**（PowerShell 运行 `Get-FileHash <压缩包> -Algorithm SHA256` 比对）。
 3. 解压到反重力插件目录：
    ```text
