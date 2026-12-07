@@ -37,7 +37,15 @@ A lightweight, native Windows **C# WPF (.NET 8)** desktop pet plugin for **Googl
 
 ## Installation (Windows 10/11)
 
-1. Download the latest release ZIP from GitHub Releases (`framework-dependent` ~2 MB requires [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0), or `self-contained` requires no runtime).
+1. Pick the right build for your machine, then download its ZIP from the latest GitHub Release:
+
+   | Your machine | Download |
+   | --- | --- |
+   | No .NET installed, and you don't want to install it | `self-contained` (~70 MB) — zero dependencies |
+   | Already has [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) or SDK | `framework-dependent` (~1.5 MB) — smallest download |
+
+   Not sure? Choose `self-contained`: it runs on any Windows 10/11 with no extra setup.
+
 2. **Verify `SHA256SUMS.txt` before extracting** (`Get-FileHash <zip> -Algorithm SHA256` in PowerShell).
 3. Extract into:
    ```text
